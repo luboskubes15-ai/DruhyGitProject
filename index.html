@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moja str�nka</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #222;
+      --accent: #4a90e2;
+      --muted: #5a6d8c;
+      --radius: 16px;
+      --shadow: 0 16px 40px rgba(34, 56, 92, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: radial-gradient(circle at top left, rgba(74, 144, 226, 0.16), transparent 32%),
+                  radial-gradient(circle at bottom right, rgba(112, 211, 255, 0.14), transparent 28%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .brand strong {
+      font-size: 1.45rem;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .hero {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 36px;
+    }
+
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2.1rem, 3vw, 3rem);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      margin: 0 0 24px;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.9;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: none;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+      cursor: pointer;
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: white;
+      box-shadow: 0 14px 24px rgba(74, 144, 226, 0.24);
+    }
+
+    .button-secondary {
+      background: rgba(74, 144, 226, 0.08);
+      color: var(--accent);
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .content {
+      margin-top: 32px;
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.75;
+      flex: 1;
+    }
+
+    .footer {
+      margin-top: 42px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 620px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero {
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="brand">
+        <strong>Moja str�nka</strong>
+        <span>Jednoduch�, �ist� a pripraven� na �pravy</span>
+      </div>
+      <nav>
+        <a class="button button-secondary" href="#features">Funkcie</a>
+        <a class="button button-secondary" href="#contact">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Vitaj na str�nke, ktor� m��e� r�chlo upravi�</h1>
+      <p>T�to uk�kov� index str�nka obsahuje �ist� dizajn, responz�vne rozlo�enie a jednoduch� �t�ly. M��e� ju pou�i� ako z�klad pre svoj projekt alebo ju roz��ri� o vlastn� obsah.</p>
+      <div class="buttons">
+        <a class="button button-primary" href="#features">Prejs� na funkcie</a>
+        <a class="button button-secondary" href="#contact">Nap�sa�</a>
+      </div>
+    </section>
+
+    <section id="features" class="content">
+      <article class="card">
+        <h2>Modern� dizajn</h2>
+        <p>Prieh�adn� paleta farieb, jemn� tiene a responz�vne usporiadanie zaru�uj� pekn� vzh�ad na ka�dom zariaden�.</p>
+      </article>
+      <article class="card">
+        <h2>Jednoduch� pou�itie</h2>
+        <p>Odkazy a rozlo�enie s� pripraven� na r�chlu �pravu. Pridaj svoj obsah, obr�zky alebo nov� sekcie bez zbyto�n�ch komplik�ci�.</p>
+      </article>
+      <article class="card">
+        <h2>Flexibilnos�</h2>
+        <p>�trukt�ra je navrhnut� tak, aby si mohol �ahko roz��ri� str�nku o portf�lio, blog alebo firemn� web.</p>
+      </article>
+    </section>
+
+    <footer id="contact" class="footer">
+      <p>Potrebujete pomoc s �pravou? Sta�� vlo�i� svoj text sem a str�nka bude pripraven�.</p>
+    </footer>
+  </main>
+</body>
+</html>
